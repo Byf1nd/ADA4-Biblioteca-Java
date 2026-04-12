@@ -3,10 +3,10 @@
 
 Este proyecto consiste en un sistema de consola en Java para gestionar préstamos de libros, diseñado específicamente para ser **tolerante a fallas**. Implementa un manejo robusto de excepciones y utiliza aserciones para validar la lógica del negocio.
 
-### 👥 Integrantes del Equipo
+### Integrantes del Equipo
 * Paula Méndez Ortega
 
-### 🚀 Descripción del Proyecto
+### Descripción del Proyecto
 El sistema permite:
 * Registrar libros (validando copias no negativas).
 * Registrar usuarios.
@@ -18,7 +18,7 @@ El sistema permite:
 * Creación y uso de excepciones personalizadas (`LibroNoEncontradoException`, `LibroNoDisponibleException`).
 * Uso de **Aserciones** (`assert`) para depuración y validación de invariantes.
 
-### 🛠️ Instrucciones de Compilación y Ejecución
+### Instrucciones de Compilación y Ejecución
 Para ejecutar el programa correctamente y activar las aserciones, sigue estos pasos en la terminal:
 
 1. **Compilar el código:**
